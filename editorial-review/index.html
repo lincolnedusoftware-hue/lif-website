@@ -1,0 +1,457 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>LIF article review</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Poppins,system-ui,sans-serif;color:#1d2333;background:#f4f5f8;line-height:1.6}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header{background:#233060;color:#fff;padding:36px 0 30px}header h1{margin:0;font-size:28px;font-weight:600}header p{margin:6px 0 0;opacity:.85}
+.cards{display:grid;gap:12px;margin:24px 0}.card{display:flex;gap:16px;align-items:center;background:#fff;border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card h3{margin:0;font-size:17px;color:#233060;font-weight:600}.card p{margin:2px 0 0;font-size:13px;color:#5b6275}.card div{flex:1}
+.num{flex:0 0 40px;height:40px;border-radius:50%;background:#233060;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600}
+.status{font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px;background:#eef0f5;color:#5b6275;white-space:nowrap}.status.ok{background:#e3f3ea;color:#1d7a4a}.status.ch{background:#fff1d6;color:#8a5a00}.status.rw{background:#fde4e4;color:#c82329}
+.how{background:#fff;border-radius:14px;padding:16px 20px;font-size:14px;color:#4b5266}
+.art{background:#fff;border-radius:16px;margin:28px 0;padding:26px 28px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.pill{font-size:12px;color:#5b6275}.atitle{margin:4px 0 14px;color:#233060;font-size:24px;line-height:1.25}
+.meta{width:100%;border-collapse:collapse;font-size:13px}.meta th{text-align:left;width:150px;color:#5b6275;font-weight:500;padding:5px 8px 5px 0;vertical-align:top}.meta td{padding:5px 0;overflow-wrap:anywhere}main{overflow-x:hidden}
+details.read{margin-top:18px;border-top:1px solid #e6e8ee;padding-top:12px}details.read summary{cursor:pointer;font-weight:600;color:#233060;font-size:16px}
+.answer{background:#eef0f5;border-left:4px solid #233060;border-radius:8px;padding:14px 18px;margin:16px 0}.answer p{margin:6px 0 0}
+.prose h2{color:#233060;font-size:20px;margin:28px 0 8px}.prose h3{color:#233060;font-size:16px;margin:18px 0 4px}.prose img{max-width:100%;height:auto;border-radius:12px}.prose a{color:#233060}.prose table{width:100%;border-collapse:collapse;font-size:14px}.prose th{background:#233060;color:#fff;text-align:left;padding:8px}.prose td{border-bottom:1px solid #e6e8ee;padding:8px}
+mark{background:#fff1a8;padding:0 3px;font-weight:600}
+.gfx{margin:14px 0 18px}.gscroll{overflow-x:auto;border-radius:12px}.gfx .g{border-radius:12px}
+.sources{font-size:13px;margin-top:20px}
+.fb{margin-top:22px;border-top:3px solid #233060;padding-top:16px}.fb h3{margin:0 0 10px;color:#233060}.fb h4{margin:20px 0 8px;color:#233060;font-size:15px}
+.fb label{display:block;font-size:14px;font-weight:500;margin:10px 0}.fb input:not([type=radio]),.fb select,.fb textarea{display:block;width:100%;margin-top:4px;padding:9px 11px;border:1px solid #cfd3dd;border-radius:8px;font:inherit;font-size:14px}
+.fb textarea{min-height:70px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tw{overflow-x:auto}.ck{width:100%;border-collapse:collapse;font-size:13px}.ck th{background:#233060;color:#fff;text-align:left;padding:7px}.ck td{border-bottom:1px solid #e6e8ee;padding:7px;vertical-align:top}.ck td label{display:inline;margin:0 6px 0 0;font-weight:400}.ck td input:not([type=radio]){margin:0;padding:6px 8px}
+.fq{font-weight:400!important}
+button{margin-top:16px;background:#c82329;color:#fff;border:0;border-radius:99px;padding:12px 26px;font:inherit;font-weight:600;cursor:pointer}button:disabled{opacity:.6}
+.msg{font-size:14px}.history{margin-top:16px}.hitem{background:#f4f5f8;border-radius:10px;padding:12px 16px;margin:10px 0;font-size:13px}.hitem b{color:#233060}.hitem pre{white-space:pre-wrap;font-family:inherit;margin:6px 0 0}
+@media(max-width:640px){.row2{grid-template-columns:1fr}.art{padding:20px 16px}.card{flex-wrap:wrap}}
+.gfx .g{width:1000px;padding:44px 48px;background:#f4f5f8;border-radius:0}
+.gfx h2{font-weight:600;color:#233060;font-size:30px;line-height:1.2}
+.gfx .sub{color:#5b6275;font-size:17px;margin-top:6px}
+.gfx /* timeline */
+.tl{margin-top:34px;position:relative}
+.gfx .axis{display:grid;grid-template-columns:200px repeat(5,1fr);font-size:14px;color:#5b6275;margin-bottom:10px}
+.gfx .row{display:grid;grid-template-columns:200px 1fr;align-items:center;margin:14px 0}
+.gfx .lab{font-weight:600;font-size:17px;color:#233060}
+.gfx .track{position:relative;height:58px;background:#fff;border-radius:12px}
+.gfx .bar{position:absolute;top:8px;height:42px;border-radius:9px;color:#fff;font-size:15px;font-weight:500;display:flex;align-items:center;padding:0 14px;white-space:nowrap}
+.gfx .navy{background:#233060}
+.gfx .grey{background:#c5cad6;color:#233060}
+.gfx .red{background:#c82329}
+.gfx .goal{position:absolute;top:-6px;bottom:-6px;width:3px;background:#c82329}
+.gfx .note{margin-top:26px;font-size:17px;background:#fff;border-left:5px solid #c82329;padding:16px 20px;border-radius:8px}
+.gfx /* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.gfx .st{background:#fff;border-radius:14px;padding:22px 22px 24px}
+.gfx .n{width:44px;height:44px;border-radius:50%;background:#233060;color:#fff;font-weight:600;font-size:20px;display:flex;align-items:center;justify-content:center}
+.gfx .st.last .n{background:#c82329}
+.gfx .st h3{font-weight:600;font-size:19px;color:#233060;margin-top:14px}
+.gfx .st p{font-size:15px;color:#4b5266;margin-top:6px;line-height:1.45}
+.gfx /* units */
+.core{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.gfx .u{background:#233060;color:#fff;border-radius:12px;padding:18px;font-size:16px;font-weight:500;line-height:1.35;min-height:96px}
+.gfx .arrow{text-align:center;font-size:16px;color:#5b6275;margin:18px 0 12px}
+.gfx .arrow b{display:block;font-size:30px;color:#c82329;line-height:1}
+.gfx .paths{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gfx .p{background:#fff;border-radius:12px;padding:18px;border-top:5px solid #c82329}
+.gfx .p h3{font-size:19px;font-weight:600;color:#233060}
+.gfx .p p{font-size:14px;color:#4b5266;margin-top:6px;line-height:1.45}
+.gfx .end{margin-top:18px;background:#fff;border-radius:12px;padding:16px 20px;font-size:17px;text-align:center;color:#233060;font-weight:500}
+.gfx /* compare */
+table{width:100%;border-collapse:separate;border-spacing:0 10px;margin-top:22px;font-size:16px}
+.gfx th{text-align:left;color:#5b6275;font-weight:500;font-size:15px;padding:0 14px}
+.gfx td{background:#fff;padding:16px 14px;vertical-align:middle}
+.gfx td:first-child{border-radius:10px 0 0 10px;font-weight:600;color:#233060;width:24%}
+.gfx td:last-child{border-radius:0 10px 10px 0}
+.gfx .hl{color:#233060;font-weight:600}
+.gfx .y{color:#1d7a4a;font-weight:600}
+.gfx .no{color:#c82329;font-weight:600}
+.gfx /* checklist */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.gfx .card{background:#fff;border-radius:14px;padding:24px}
+.gfx .card h3{font-size:20px;font-weight:600;color:#233060;margin-bottom:12px}
+.gfx .ck{display:flex;gap:12px;font-size:16px;line-height:1.4;margin:11px 0}
+.gfx .ck i{flex:0 0 24px;height:24px;border-radius:6px;background:#233060;color:#fff;font-style:normal;font-size:15px;display:flex;align-items:center;justify-content:center}
+.gfx .card.alt .ck i{background:#c82329}
+.gfx .g{font-family:Poppins,system-ui,sans-serif;width:auto;padding:26px 24px}.gfx .g h2{font-size:22px;margin:0}.ck td:nth-child(3){white-space:nowrap}@media(max-width:700px){.gfx .steps,.gfx .core,.gfx .paths,.gfx .two{grid-template-columns:1fr 1fr}.gfx .row{grid-template-columns:110px 1fr}.gfx .tl>div:first-child{grid-template-columns:110px 1fr!important}.gfx .lab{font-size:14px}.gfx .bar{font-size:12px;padding:0 8px}.gfx table{font-size:13px}}
+</style></head><body>
+<header><div class="wrap"><h1>LIF December articles: editorial review</h1><p>Drafts 1 to 3 of 28. Not published. Read each article, then fill in the feedback form under it.</p></div></header>
+<main class="wrap">
+<div class="cards"><a class="card" href="#foundation-year-admission-january-2027"><span class="num">1</span><div><h3>Foundation year admission for January 2027: dates, steps and documents</h3><p>Planned Tue 1 Dec · 1170 words · keyword: foundation year admission January 2027</p></div><span class="status" data-status="foundation-year-admission-january-2027">Awaiting review</span></a><a class="card" href="#what-is-a-foundation-year"><span class="num">2</span><div><h3>What is a foundation year? A simple guide for Pakistani families</h3><p>Planned Wed 2 Dec · 1070 words · keyword: what is a foundation year</p></div><span class="status" data-status="what-is-a-foundation-year">Awaiting review</span></a><a class="card" href="#free-education-counselling-session"><span class="num">3</span><div><h3>What happens in a free counselling session (and what to bring)</h3><p>Planned Thu 3 Dec · 970 words · keyword: free education counselling</p></div><span class="status" data-status="free-education-counselling-session">Awaiting review</span></a></div>
+<div class="how"><b>How to review:</b> open "Read the article", check it, then fill in the form and press Save. Yellow highlights are facts admissions must confirm. Every saved review appears under the form, and the status above updates. Prefer to edit the text directly? Use the Google Doc link in each article.</div>
+<section class="art" id="foundation-year-admission-january-2027">
+<div class="arthead"><span class="pill">Article 1 of 28</span><h2 class="atitle">Foundation year admission for January 2027: dates, steps and documents</h2>
+<table class="meta"><tr><th>Web address</th><td>lincolninternationalfoundation.com/foundation-year-admission-january-2027</td></tr><tr><th>SEO title</th><td>Foundation Year Admission January 2027 | LIF</td></tr><tr><th>Meta description</th><td>How to join the January 2027 intake of the NCC Education Level 3 International Foundation Diploma at LIF: who can apply, the steps, the documents and fees, and why a January start does not put you behind.</td></tr><tr><th>Main keyword</th><td>foundation year admission January 2027</td></tr><tr><th>Google Doc</th><td><a href="https://docs.google.com/document/d/1UbxACBodVJ4cszaHKuuvCjDJBGBy61Y3xkeFVHlfkz4/edit" target="_blank">Open the editable Google Doc</a></td></tr></table></div>
+<details class="read"><summary>Read the article</summary>
+<div class="answer"><b>The short answer</b><p>Admissions for the January 2027 intake of the NCC Education Level 3 International Foundation Diploma at Lincoln International Foundation (LIF) are open now. You can apply with five O Level or IGCSE passes at grade C or above (including English and Maths), or at least 55% in Matric. A January start does not put you behind: LIF delivers the diploma over 14 months, so you finish in early 2028, in time to apply for degrees that start in September 2028, the same intake your A Level classmates aim for.</p></div>
+<div class="prose">
+<p><strong>Admissions for the January 2027 intake are open now.</strong> If you have finished O Levels, IGCSE or Matric and want a faster, university-style route to a bachelor's degree, the NCC Education Level 3 International Foundation Diploma starts at Lincoln International Foundation (LIF) in January 2027. This guide gives you the dates, the steps from first question to first class, the documents to keep ready, and the fees, in one place.</p>
+
+<p><img src="https://lincolninternationalfoundation.com/assets/img/ph/e1-1600.webp" srcset="https://lincolninternationalfoundation.com/assets/img/ph/e1-800.webp 800w, https://lincolninternationalfoundation.com/assets/img/ph/e1-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="1600" height="1067" alt="Three LIF foundation students in the NASTP atrium" loading="lazy"></p>
+
+<h2>When does the January 2027 intake start?</h2>
+<p>Classes for the January 2027 intake begin on <strong><mark>[START DATE: admissions to confirm]</mark></strong>, and the last day to apply is <strong><mark>[APPLICATION DEADLINE: admissions to confirm]</mark></strong>. We keep a limited number of places in each cohort so that every class stays focused, so it is worth starting your application early rather than near the deadline.</p>
+<p>Here are the key dates at a glance:</p>
+<div class="table-wrap"><table><thead><tr><th>What</th><th>When</th></tr></thead><tbody>
+<tr><td>Applications open</td><td>Now</td></tr>
+<tr><td>Cambridge O Level and IGCSE results (November 2026 series)</td><td>14 January 2027</td></tr>
+<tr><td>Application deadline</td><td><mark>[admissions to confirm]</mark></td></tr>
+<tr><td>First day of classes</td><td><mark>[admissions to confirm]</mark></td></tr>
+<tr><td>Diploma completed</td><td>Early 2028 (LIF delivers the diploma over 14 months)</td></tr>
+</tbody></table></div>
+
+<h2>Does a January start put you behind?</h2><div class="gfx"><div class="gscroll"><div class="g" id="g1">
+<h2>A January start does not put you behind</h2>
+<p class="sub">Two students who finished O Levels in 2026, aiming for the same September 2028 degree intake</p>
+<div class="tl" style="margin-left:0">
+<div style="display:grid;grid-template-columns:200px 1fr"><span></span><div style="position:relative;height:24px;font-size:14px;color:#5b6275">
+<span style="position:absolute;left:3.7%">Aug 2026</span><span style="position:absolute;left:22.2%">Jan 2027</span><span style="position:absolute;left:66.7%">Jan 2028</span><span style="position:absolute;right:0;color:#c82329;font-weight:600">Sep 2028: Year 1</span></div></div>
+<div class="row"><div class="lab">A Levels</div><div class="track"><div class="bar grey" style="left:3.7%;width:81.5%">AS and A2: about 2 years</div><div class="goal" style="left:96.3%"></div></div></div>
+<div class="row"><div class="lab">Foundation year<br><span style="font-weight:400;font-size:14px;color:#5b6275">from January 2027</span></div><div class="track"><div class="bar navy" style="left:22.2%;width:51.9%">14 months at LIF</div><div class="goal" style="left:96.3%"></div></div></div>
+</div>
+<p class="note"><b>Both reach Year 1 in September 2028.</b> Entry depends on your grades and each university's rules.</p>
+</div>
+</div></div>
+<p>No, and this is the question parents ask us most. Here is how the timing works for a student who finished O Levels in 2026:</p>
+<ul>
+<li><strong>A Levels from August 2026:</strong> two years of study, final exams in mid-2028, then university from September 2028.</li>
+<li><strong>Foundation year from January 2027:</strong> LIF delivers the diploma over 14 months, so you finish in early 2028. That leaves time to apply for degrees that start in September 2028, the same intake.</li>
+</ul>
+<p>So a student who spends the autumn deciding, resting or retaking a subject still reaches Year 1 of a degree at the same time as friends who went straight into A Levels. The difference is that the foundation year is built around university-style study: research, academic writing, presentations and English for academic purposes, the skills first-year students often find hardest.</p>
+<p>Entry to any degree depends on your grades and each university's rules, so we help you plan your applications while you study.</p>
+
+<h2>Who can apply for the January 2027 intake?</h2>
+<p>You can apply if you have one of the following:</p>
+<ul>
+<li><strong>O Levels or IGCSE:</strong> five subjects at grade C or above, including English and Mathematics.</li>
+<li><strong>Matric (SSC):</strong> at least 55% marks.</li>
+<li><strong>AS or A Levels:</strong> you can apply on the basis of the qualifications you have completed. This suits students who have started A Levels and want a change of route.</li>
+</ul>
+<p>Everyone also takes the free NCC Education English Placement Test, so there is no need to book IELTS before you join. Applicants who meet these criteria may be eligible, subject to assessment. You can see the full requirements on our <a href="https://lincolninternationalfoundation.com/foundation-year" target="_blank">Foundation Year page</a>.</p>
+
+<h2>Can you apply before your O Level results come out?</h2>
+<p>Yes, you can start. If you sat Cambridge O Levels or IGCSE in the November 2026 series, your results are released on 14 January 2027. Tell our admissions team which subjects you sat and the grades you expect. They will explain how your place is confirmed once your results are out. <mark>[Admissions to confirm the exact rule for students awaiting results.]</mark></p>
+
+<h2>What are the steps to join?</h2><div class="gfx"><div class="gscroll"><div class="g" id="g2">
+<h2>Six steps from first question to first class</h2>
+<p class="sub">January 2027 intake, NCC Education Level 3 International Foundation Diploma</p>
+<div class="steps">
+<div class="st"><div class="n">1</div><h3>Check where you stand</h3><p>Five O Level or IGCSE Cs (with English and Maths), or 55% in Matric.</p></div>
+<div class="st"><div class="n">2</div><h3>Free counselling</h3><p>Talk it through with our admissions team, parents welcome.</p></div>
+<div class="st"><div class="n">3</div><h3>English Placement Test</h3><p>The free NCC Education test every student takes.</p></div>
+<div class="st"><div class="n">4</div><h3>Apply with documents</h3><p>Results, B-Form or CNIC, parent CNIC, photos.</p></div>
+<div class="st"><div class="n">5</div><h3>Confirm your place</h3><p>Pay the first semester fee. Admissions tells you what is due.</p></div>
+<div class="st last"><div class="n">6</div><h3>Start in January</h3><p>Weekday classes, in person at NASTP.</p></div>
+</div></div>
+</div></div>
+<ol>
+<li><strong>Check where you stand.</strong> Compare your results with the entry requirements above, or use the 30-second readiness check on our <a href="https://lincolninternationalfoundation.com/foundation-year" target="_blank">Foundation Year page</a>.</li>
+<li><strong>Book a free counselling session.</strong> Sit down with our admissions team, with your parents if you like. We go through your results, your target degree and country, and whether this route fits you. <a href="https://lincolninternationalfoundation.com/counselling" target="_blank">Book a counselling session</a>.</li>
+<li><strong>Take the free English Placement Test.</strong> This is the NCC Education test every student takes. It shows us where your English is now, not whether you are "good enough".</li>
+<li><strong>Send your application and documents.</strong> Use our <a href="https://lincolninternationalfoundation.com/apply" target="_blank">application form</a> and keep the documents below ready.</li>
+<li><strong>Confirm your place and pay the first semester fee.</strong> Admissions will tell you what is due and when.</li>
+<li><strong>Join your first class.</strong> Classes run on weekdays, in person at our campus in the National Aerospace Science and Technology Park (NASTP) on Shahra-e-Faisal.</li>
+</ol>
+
+<h2>Which documents do you need?</h2>
+<p>Keep clear copies of these ready. You do not need them all for your first counselling session, but having them speeds up your application.</p>
+<ul>
+<li>Your O Level, IGCSE or Matric result statement (or the subjects you are waiting on)</li>
+<li>AS or A Level results, if you have any</li>
+<li>Your B-Form or CNIC</li>
+<li>A parent or guardian's CNIC</li>
+<li>Recent passport-size photographs</li>
+</ul>
+<p><mark>[Admissions to confirm the final document list.]</mark> If something is missing, apply anyway and tell us. We will tell you what can follow later.</p>
+
+<h2>How much does the foundation year cost?</h2>
+<p>The fee at LIF is <strong>PKR 250,000 per semester</strong>, plus <strong>GBP 500 payable to NCC Education UK</strong> for the full programme. Merit-based scholarships may be available, and our admissions team can tell you who qualifies. Ask for a full written breakdown at your counselling session so you know the total before you commit.</p>
+
+<h2>What will you study from January?</h2>
+<p>Every student takes the same four core units first:</p>
+<ul>
+<li>Developing English Language Skills</li>
+<li>English for Academic Purposes</li>
+<li>Mathematics for University Study</li>
+<li>Research and Study Skills for University Study</li>
+</ul>
+<p>You then choose a pathway, Business, Computing, Law or Accounting, which shapes the degree you move on to. After the diploma you can apply for Year 1 of a bachelor's degree at 100+ universities in 20+ countries that recognise it (NCC Education), including universities in the UK, Australia, Canada, Malaysia and the UAE. See the <a href="https://lincolninternationalfoundation.com/universities" target="_blank">universities that accept the diploma</a>.</p>
+
+<h2>What should you do this week?</h2>
+<p>If you are thinking about January, the most useful thing you can do now is talk to us. A counselling session is free, takes about <mark>[DURATION: admissions to confirm]</mark>, and you leave knowing whether you are eligible, what it costs and what your next step is. Read <a href="https://lincolninternationalfoundation.com/free-education-counselling-session" target="_blank">what happens in a free counselling session</a>, or new to this route, start with <a href="https://lincolninternationalfoundation.com/what-is-a-foundation-year" target="_blank">what a foundation year is</a>.</p>
+<p><strong><a href="https://lincolninternationalfoundation.com/counselling" target="_blank">Book your free counselling session</a> or call 0307 543 543 1, Monday to Saturday, 10am to 6pm.</strong></p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is it too late to join the foundation year in January 2027?</h3>
+<p>No. Admissions for the January 2027 intake are open now. Places in each cohort are limited, so it is best to apply before the deadline rather than on it.</p>
+<h3>Will I be a year behind if I start in January instead of September?</h3>
+<p>No. LIF delivers the diploma over 14 months, so a January 2027 start finishes in early 2028, in time to apply for degrees starting in September 2028, the same intake as students who started A Levels in 2026.</p>
+<h3>Do I need IELTS to apply?</h3>
+<p>No. Every student takes the free NCC Education English Placement Test. Some universities ask for IELTS later, for certain courses, and we help you plan for that.</p>
+<h3>Can I join with Matric?</h3>
+<p>Yes. Matric students need at least 55% marks to apply, subject to assessment.</p>
+</div>
+<div class="sources"><b>Sources we checked</b><ol><li><a href="https://www.nccedu.com/new-partner-centres/lincoln-international-foundation-partners-with-ncc-education-to-expand-uk-accredited-pathways-to-global-opportunities/" target="_blank" rel="noopener">NCC Education: Lincoln International Foundation partners with NCC Education</a></li><li><a href="https://www.nccedu.com/university-progression/" target="_blank" rel="noopener">NCC Education: University progression</a></li><li><a href="https://help.cambridgeinternational.org/hc/en-gb/articles/29567611785234-When-will-November-2026-results-be-released" target="_blank" rel="noopener">Cambridge International: When will November 2026 results be released?</a></li><li><a href="https://lincolninternationalfoundation.com/foundation-year" target="_blank" rel="noopener">LIF: The Foundation Programme (entry requirements and fees)</a></li></ol></div>
+</details>
+<form class="fb" data-article="foundation-year-admission-january-2027" data-title="Foundation year admission for January 2027: dates, steps and documents">
+<h3>Editor feedback and questions</h3>
+<div class="row2"><label>Your name<input name="editor" required></label><label>Decision<select name="decision" required><option value="">Choose…</option><option>Approve</option><option>Approve with changes</option><option>Rewrite</option></select></label></div>
+<h4>1. Before we publish checklist</h4><div class="tw"><table class="ck"><tr><th>#</th><th>Check</th><th>Pass?</th><th>Comment</th></tr><tr><td>1</td><td>Answers one clear question no other LIF article answers</td><td><label><input type="radio" name="c1" value="Yes"> Yes</label> <label><input type="radio" name="c1" value="No"> No</label></td><td><input name="c1_note" placeholder="Comment"></td></tr><tr><td>2</td><td>First 2-3 sentences give the direct answer</td><td><label><input type="radio" name="c2" value="Yes"> Yes</label> <label><input type="radio" name="c2" value="No"> No</label></td><td><input name="c2_note" placeholder="Comment"></td></tr><tr><td>3</td><td>Includes something only LIF can add</td><td><label><input type="radio" name="c3" value="Yes"> Yes</label> <label><input type="radio" name="c3" value="No"> No</label></td><td><input name="c3_note" placeholder="Comment"></td></tr><tr><td>4</td><td>Every fact matches the &#x27;Facts we can say&#x27; list</td><td><label><input type="radio" name="c4" value="Yes"> Yes</label> <label><input type="radio" name="c4" value="No"> No</label></td><td><input name="c4_note" placeholder="Comment"></td></tr><tr><td>5</td><td>Shows writer, &#x27;Reviewed by&#x27; and date</td><td><label><input type="radio" name="c5" value="Yes"> Yes</label> <label><input type="radio" name="c5" value="No"> No</label></td><td><input name="c5_note" placeholder="Comment"></td></tr><tr><td>6</td><td>Main keyword in title, first paragraph and web address</td><td><label><input type="radio" name="c6" value="Yes"> Yes</label> <label><input type="radio" name="c6" value="No"> No</label></td><td><input name="c6_note" placeholder="Comment"></td></tr><tr><td>7</td><td>Links to hub page and 2-3 related articles</td><td><label><input type="radio" name="c7" value="Yes"> Yes</label> <label><input type="radio" name="c7" value="No"> No</label></td><td><input name="c7_note" placeholder="Comment"></td></tr><tr><td>8</td><td>Ends with a next step (counselling or WhatsApp)</td><td><label><input type="radio" name="c8" value="Yes"> Yes</label> <label><input type="radio" name="c8" value="No"> No</label></td><td><input name="c8_note" placeholder="Comment"></td></tr><tr><td>9</td><td>Brand rules: 14 months, &#x27;focused&#x27;, no &#x27;Karachi&#x27; in headings, no transport, no testimonials</td><td><label><input type="radio" name="c9" value="Yes"> Yes</label> <label><input type="radio" name="c9" value="No"> No</label></td><td><input name="c9_note" placeholder="Comment"></td></tr></table></div>
+<h4>2. Facts to confirm</h4><label class="fq">First day of classes for the January 2027 intake<input name="f1" data-q="First day of classes for the January 2027 intake"></label><label class="fq">Application deadline<input name="f2" data-q="Application deadline"></label><label class="fq">Final list of documents to apply<input name="f3" data-q="Final list of documents to apply"></label><label class="fq">How a place is confirmed for students awaiting November 2026 O Level results (out 14 Jan 2027)<input name="f4" data-q="How a place is confirmed for students awaiting November 2026 O Level results (out 14 Jan 2027)"></label><label class="fq">How long a counselling session takes<input name="f5" data-q="How long a counselling session takes"></label><label class="fq">Does a January 2027 start finish in early 2028, in time for September 2028 degree intakes?<input name="f6" data-q="Does a January 2027 start finish in early 2028, in time for September 2028 degree intakes?"></label><label class="fq">Number of semesters in the 14 months (for the full rupee total)<input name="f7" data-q="Number of semesters in the 14 months (for the full rupee total)"></label>
+<h4>3. Your feedback</h4>
+<label>Anything unclear, wrong or missing?<textarea name="q1"></textarea></label>
+<label>Does the tone sound right for students and parents?<textarea name="q2"></textarea></label>
+<label>Do the graphics and photos work?<textarea name="q3"></textarea></label>
+<label>Anything we should never say, or must add?<textarea name="q4"></textarea></label>
+<label>Other questions for the writer<textarea name="q5"></textarea></label>
+<button type="submit">Save feedback</button><p class="msg" role="status"></p>
+</form>
+<div class="history" data-history="foundation-year-admission-january-2027"></div>
+</section><section class="art" id="what-is-a-foundation-year">
+<div class="arthead"><span class="pill">Article 2 of 28</span><h2 class="atitle">What is a foundation year? A simple guide for Pakistani families</h2>
+<table class="meta"><tr><th>Web address</th><td>lincolninternationalfoundation.com/what-is-a-foundation-year</td></tr><tr><th>SEO title</th><td>What Is a Foundation Year? A Simple Guide | LIF</td></tr><tr><th>Meta description</th><td>What a foundation year is, who it suits, what you study, how long it takes and where it leads, explained simply for students finishing O Levels or Matric and their parents.</td></tr><tr><th>Main keyword</th><td>what is a foundation year</td></tr><tr><th>Google Doc</th><td><a href="https://docs.google.com/document/d/1WEGMSlUAPRYUPxKlcVXe7CTDHDl6jV_uhK3KY1qt1nY/edit" target="_blank">Open the editable Google Doc</a></td></tr></table></div>
+<details class="read"><summary>Read the article</summary>
+<div class="answer"><b>The short answer</b><p>A foundation year is a pre-university course that prepares you for the first year of a bachelor's degree. In Pakistan, students usually take it after O Levels or Matric instead of A Levels or FSc. At Lincoln International Foundation (LIF) it is the NCC Education Level 3 International Foundation Diploma, delivered over 14 months, and it is recognised for Year 1 entry by 100+ universities in 20+ countries (NCC Education). Entry to any degree still depends on your grades and each university's rules.</p></div>
+<div class="prose">
+<p><strong>A foundation year is a pre-university course that gets you ready for the first year of a bachelor's degree.</strong> Students in Pakistan usually take it after O Levels or Matric, in place of A Levels or FSc. It focuses on what university actually asks of you: academic English, maths, research, writing and presenting, plus the subjects that lead into your chosen degree. This guide explains it in plain words, so students and parents can decide together.</p>
+
+<p><img src="https://lincolninternationalfoundation.com/assets/img/ph/f1-1600.webp" srcset="https://lincolninternationalfoundation.com/assets/img/ph/f1-800.webp 800w, https://lincolninternationalfoundation.com/assets/img/ph/f1-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="1600" height="1067" alt="Foundation year students in a lecture at Lincoln International Foundation" loading="lazy"></p>
+
+<h2>What does a foundation year mean, in simple words?</h2>
+<p>Think of it as the bridge between school and university. A Levels and FSc are broad school qualifications that many students use to apply to university. A foundation year is built for one job: to prepare you for a degree and lead you into its first year.</p>
+<p>The foundation year we teach is the <strong>NCC Education Level 3 International Foundation Diploma for Higher Education Studies</strong>. You may also hear it called the International Foundation Year or IFY. NCC Education is a UK awarding body, and "Level 3" is the level of the qualification on the UK's qualification framework. Lincoln International Foundation is an NCC Education-accredited partner for this diploma.</p>
+
+<h2>Who is a foundation year for?</h2>
+<p>In our counselling sessions, it tends to suit students who:</p>
+<ul>
+<li>have finished O Levels, IGCSE or Matric and want a direct route to a bachelor's degree;</li>
+<li>want to study abroad, or keep that option open, in countries such as the UK, Australia, Canada, Malaysia or the UAE;</li>
+<li>learn better through assignments, presentations and discussion than through two years of exam preparation;</li>
+<li>started A Levels and feel it is not working for them.</li>
+</ul>
+<p>It is not only for students with weaker grades. Many choose it because it fits how they want to learn and where they want to go.</p>
+
+<h2>Who is a foundation year not for?</h2>
+<p>We would rather tell you this now. A foundation year is not the route for MBBS, BDS or engineering in Pakistan, and medicine, dentistry and engineering abroad usually require A Levels. If one of these is your goal, a foundation year is probably not your best route. Some universities also ask for specific A Level subjects for certain courses, so always check the rules of the course you want before you commit.</p>
+
+<h2>What do you study in a foundation year?</h2><div class="gfx"><div class="gscroll"><div class="g" id="g4">
+<h2>What you study</h2>
+<p class="sub">Four core units for everyone, then a pathway that leads into your degree</p>
+<div class="core"><div class="u">Developing English Language Skills</div><div class="u">English for Academic Purposes</div><div class="u">Mathematics for University Study</div><div class="u">Research and Study Skills</div></div>
+<div class="arrow"><b>↓</b>Then choose your pathway</div>
+<div class="paths">
+<div class="p"><h3>Business</h3><p>BBA, Business Management, International Management</p></div>
+<div class="p"><h3>Computing</h3><p>Computer Science, AI, Cyber Security</p></div>
+<div class="p"><h3>Law</h3><p>LLB, Law with Business, Criminology and Law</p></div>
+<div class="p"><h3>Accounting</h3><p>Accounting and Finance</p></div>
+</div>
+<div class="end">Then apply for Year 1 at 100+ universities in 20+ countries (NCC Education)</div>
+</div>
+</div></div>
+<p>At LIF, every student takes four core units:</p>
+<ul>
+<li><strong>Developing English Language Skills:</strong> reading, listening, writing and speaking.</li>
+<li><strong>English for Academic Purposes:</strong> the English you need for lectures, essays and seminars.</li>
+<li><strong>Mathematics for University Study:</strong> the maths used in business, computing and social science degrees.</li>
+<li><strong>Research and Study Skills for University Study:</strong> research, academic writing, referencing, critical thinking and presenting.</li>
+</ul>
+<p>You then choose a pathway that leads into your degree: <strong>Business, Computing, Law or Accounting</strong>. For example, the Computing pathway includes Introduction to Programming with Python, and the Law pathway includes Law for University Study. Units are assessed through exams, written assignments and presentations, so you are not relying on one big exam at the end.</p>
+
+<h2>How long does a foundation year take?</h2>
+<p>LIF delivers the diploma over 14 months, with classes on weekdays, in person. A Levels and FSc each take about two years before you can start a degree, so a foundation year is a shorter route to Year 1.</p>
+<div class="gfx"><div class="gscroll"><div class="g" id="g3">
+<h2>Foundation year, A Levels or FSc?</h2>
+<p class="sub">The main differences at a glance</p>
+<table><tr><th></th><th>Foundation year (NCC Level 3)</th><th>A Levels</th><th>FSc / Intermediate</th></tr>
+<tr><td>Time before a degree</td><td class="hl">14 months at LIF</td><td>About 2 years</td><td>About 2 years</td></tr>
+<tr><td>Built for</td><td class="hl">Entry to Year 1 of a degree</td><td>Broad school qualification</td><td>Broad school qualification</td></tr>
+<tr><td>Assessment</td><td class="hl">Exams, assignments and presentations</td><td>Mainly final exams</td><td>Mainly board exams</td></tr>
+<tr><td>Route to MBBS or engineering in Pakistan</td><td class="no">No</td><td>Check each course</td><td class="y">Yes, with the right subjects</td></tr>
+</table></div>
+</div></div>
+
+<h2>Where can a foundation year take you?</h2>
+<p>The NCC Education Level 3 International Foundation Diploma is recognised for Year 1 entry by 100+ universities in 20+ countries (NCC Education). They include universities in the UK, Australia and New Zealand, Canada, Malaysia and Singapore, and the UAE. Popular degrees after it include business, computer science, law and accounting and finance.</p>
+<p>Two honest points matter here. First, entry depends on your grades and each university's rules: no university guarantees a place. Second, the diploma carries no UCAS points; universities assess it directly. You can see examples on our <a href="https://lincolninternationalfoundation.com/universities" target="_blank">universities page</a>.</p>
+
+<h2>Who can join a foundation year?</h2>
+<p>At LIF, you can apply with five O Level or IGCSE subjects at grade C or above (including English and Maths), or at least 55% in Matric. If you have AS or A Levels, you apply on the basis of what you have completed. Everyone takes the free NCC Education English Placement Test. Full details are on our <a href="https://lincolninternationalfoundation.com/foundation-year" target="_blank">Foundation Year page</a>.</p>
+
+<h2>What does a foundation year cost?</h2>
+<p>At LIF the fee is PKR 250,000 per semester, plus GBP 500 payable to NCC Education UK for the full programme. Merit-based scholarships may be available. Ask for a written breakdown at your counselling session so you can see the full total.</p>
+
+<h2>How do you decide if it is right for you?</h2>
+<p>Start with three questions: Which degree do you want? In which country? And does that course accept the foundation diploma? If you are not sure yet, that is normal. A free counselling session with our admissions team is the quickest way to get honest answers for your situation. Find out <a href="https://lincolninternationalfoundation.com/free-education-counselling-session" target="_blank">what happens in a counselling session</a>, or, if you are ready to start, read the steps for the <a href="https://lincolninternationalfoundation.com/foundation-year-admission-january-2027" target="_blank">January 2027 intake</a>.</p>
+<p><strong><a href="https://lincolninternationalfoundation.com/counselling" target="_blank">Book a free counselling session</a> or message us on WhatsApp at 0307 543 543 1, Monday to Saturday, 10am to 6pm.</strong></p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is a foundation year the same as A Levels?</h3>
+<p>No. A Levels are a two-year school qualification. A foundation year is a shorter course designed to lead into the first year of a degree. At LIF it takes 14 months.</p>
+<h3>Is a foundation year recognised?</h3>
+<p>The NCC Education Level 3 International Foundation Diploma is recognised for Year 1 entry by 100+ universities in 20+ countries (NCC Education). Entry depends on your grades and each university's rules.</p>
+<h3>Can I study medicine after a foundation year?</h3>
+<p>Not in Pakistan. A foundation year is not the route for MBBS, BDS or engineering here, and these courses abroad usually require A Levels.</p>
+<h3>Can I do a foundation year after Matric?</h3>
+<p>Yes. At LIF, Matric students with at least 55% marks can apply, subject to assessment.</p>
+</div>
+<div class="sources"><b>Sources we checked</b><ol><li><a href="https://www.nccedu.com/university-progression/" target="_blank" rel="noopener">NCC Education: University progression</a></li><li><a href="https://issuu.com/nccedu/docs/l3ifdhes_feb2025_ed01" target="_blank" rel="noopener">NCC Education: Level 3 International Foundation Diploma brochure (Feb 2025)</a></li><li><a href="https://lincolninternationalfoundation.com/foundation-year" target="_blank" rel="noopener">LIF: The Foundation Programme</a></li></ol></div>
+</details>
+<form class="fb" data-article="what-is-a-foundation-year" data-title="What is a foundation year? A simple guide for Pakistani families">
+<h3>Editor feedback and questions</h3>
+<div class="row2"><label>Your name<input name="editor" required></label><label>Decision<select name="decision" required><option value="">Choose…</option><option>Approve</option><option>Approve with changes</option><option>Rewrite</option></select></label></div>
+<h4>1. Before we publish checklist</h4><div class="tw"><table class="ck"><tr><th>#</th><th>Check</th><th>Pass?</th><th>Comment</th></tr><tr><td>1</td><td>Answers one clear question no other LIF article answers</td><td><label><input type="radio" name="c1" value="Yes"> Yes</label> <label><input type="radio" name="c1" value="No"> No</label></td><td><input name="c1_note" placeholder="Comment"></td></tr><tr><td>2</td><td>First 2-3 sentences give the direct answer</td><td><label><input type="radio" name="c2" value="Yes"> Yes</label> <label><input type="radio" name="c2" value="No"> No</label></td><td><input name="c2_note" placeholder="Comment"></td></tr><tr><td>3</td><td>Includes something only LIF can add</td><td><label><input type="radio" name="c3" value="Yes"> Yes</label> <label><input type="radio" name="c3" value="No"> No</label></td><td><input name="c3_note" placeholder="Comment"></td></tr><tr><td>4</td><td>Every fact matches the &#x27;Facts we can say&#x27; list</td><td><label><input type="radio" name="c4" value="Yes"> Yes</label> <label><input type="radio" name="c4" value="No"> No</label></td><td><input name="c4_note" placeholder="Comment"></td></tr><tr><td>5</td><td>Shows writer, &#x27;Reviewed by&#x27; and date</td><td><label><input type="radio" name="c5" value="Yes"> Yes</label> <label><input type="radio" name="c5" value="No"> No</label></td><td><input name="c5_note" placeholder="Comment"></td></tr><tr><td>6</td><td>Main keyword in title, first paragraph and web address</td><td><label><input type="radio" name="c6" value="Yes"> Yes</label> <label><input type="radio" name="c6" value="No"> No</label></td><td><input name="c6_note" placeholder="Comment"></td></tr><tr><td>7</td><td>Links to hub page and 2-3 related articles</td><td><label><input type="radio" name="c7" value="Yes"> Yes</label> <label><input type="radio" name="c7" value="No"> No</label></td><td><input name="c7_note" placeholder="Comment"></td></tr><tr><td>8</td><td>Ends with a next step (counselling or WhatsApp)</td><td><label><input type="radio" name="c8" value="Yes"> Yes</label> <label><input type="radio" name="c8" value="No"> No</label></td><td><input name="c8_note" placeholder="Comment"></td></tr><tr><td>9</td><td>Brand rules: 14 months, &#x27;focused&#x27;, no &#x27;Karachi&#x27; in headings, no transport, no testimonials</td><td><label><input type="radio" name="c9" value="Yes"> Yes</label> <label><input type="radio" name="c9" value="No"> No</label></td><td><input name="c9_note" placeholder="Comment"></td></tr></table></div>
+<h4>2. Facts to confirm</h4><label class="fq">Is the comparison with A Levels and FSc fair and accurate?<input name="f1" data-q="Is the comparison with A Levels and FSc fair and accurate?"></label><label class="fq">Are the example degrees for each pathway right?<input name="f2" data-q="Are the example degrees for each pathway right?"></label><label class="fq">Number of semesters in the 14 months (for the full rupee total)<input name="f3" data-q="Number of semesters in the 14 months (for the full rupee total)"></label>
+<h4>3. Your feedback</h4>
+<label>Anything unclear, wrong or missing?<textarea name="q1"></textarea></label>
+<label>Does the tone sound right for students and parents?<textarea name="q2"></textarea></label>
+<label>Do the graphics and photos work?<textarea name="q3"></textarea></label>
+<label>Anything we should never say, or must add?<textarea name="q4"></textarea></label>
+<label>Other questions for the writer<textarea name="q5"></textarea></label>
+<button type="submit">Save feedback</button><p class="msg" role="status"></p>
+</form>
+<div class="history" data-history="what-is-a-foundation-year"></div>
+</section><section class="art" id="free-education-counselling-session">
+<div class="arthead"><span class="pill">Article 3 of 28</span><h2 class="atitle">What happens in a free counselling session (and what to bring)</h2>
+<table class="meta"><tr><th>Web address</th><td>lincolninternationalfoundation.com/free-education-counselling-session</td></tr><tr><th>SEO title</th><td>Free Education Counselling: What to Expect | LIF</td></tr><tr><th>Meta description</th><td>What happens in a free education counselling session at Lincoln International Foundation, how long it takes, what to bring, and the questions worth asking before you choose a route after O Levels or Matric.</td></tr><tr><th>Main keyword</th><td>free education counselling</td></tr><tr><th>Google Doc</th><td><a href="https://docs.google.com/document/d/1KhNZMk2B1ex4zAO7ZdI1dc4Mqj7a8K-YpODklwC0gLs/edit" target="_blank">Open the editable Google Doc</a></td></tr></table></div>
+<details class="read"><summary>Read the article</summary>
+<div class="answer"><b>The short answer</b><p>A free counselling session at Lincoln International Foundation (LIF) is a one-to-one conversation with our admissions team, with your parents welcome. We look at your results, the degree and country you have in mind, and whether the NCC Education Level 3 International Foundation Diploma fits you, and we answer questions on entry, fees and universities. Bring your latest results and your questions. There is no cost and no obligation to apply.</p></div>
+<div class="prose">
+<p><strong>A free counselling session at LIF is an honest conversation about your next step after school, not a sales pitch.</strong> You sit down with our admissions team, with your parents if you like, and we work out together whether the foundation year fits your results, your goals and your budget. It costs nothing, and you are under no obligation to apply. Here is exactly what happens, how to prepare, and what to bring.</p>
+
+<p><img src="https://lincolninternationalfoundation.com/assets/img/ph/c1-1600.webp" srcset="https://lincolninternationalfoundation.com/assets/img/ph/c1-800.webp 800w, https://lincolninternationalfoundation.com/assets/img/ph/c1-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="1600" height="1067" alt="Students talking with an LIF advisor around a table" loading="lazy"></p>
+
+<h2>What is a free counselling session?</h2>
+<p>It is a one-to-one meeting with the LIF admissions team. Our job in that meeting is to help you make an informed decision about what to study after O Levels, IGCSE, Matric, AS Levels or Intermediate. Sometimes the honest answer is that the foundation year is right for you. Sometimes it is that another route fits better, and we will tell you that too.</p>
+
+<h2>How do you book a session?</h2>
+<ol>
+<li>Fill in the short <a href="https://lincolninternationalfoundation.com/counselling" target="_blank">counselling form</a>: your name, contact details, school or college, current qualification, latest grades and the date you would prefer.</li>
+<li>Our admissions team calls you to confirm the time.</li>
+<li>Come to our campus at the National Aerospace Science and Technology Park (NASTP) on Shahra-e-Faisal, Monday to Saturday, 10am to 6pm.</li>
+</ol>
+<p>Prefer to talk first? Call or WhatsApp 0307 543 543 1. <mark>[Admissions to confirm whether sessions can also be held by phone or video call.]</mark></p>
+
+<h2>What happens during the session?</h2><div class="gfx"><div class="gscroll"><div class="g" id="g5">
+<h2>What happens in your free counselling session</h2>
+<p class="sub">One honest conversation, in seven parts</p>
+<div class="steps">
+<div class="st"><div class="n">1</div><h3>Where you are now</h3><p>Your results, or the grades you expect.</p></div>
+<div class="st"><div class="n">2</div><h3>Where you want to go</h3><p>The degree and countries you have in mind.</p></div>
+<div class="st"><div class="n">3</div><h3>Does the route fit?</h3><p>The diploma, pathways and assessment, in plain words.</p></div>
+<div class="st"><div class="n">4</div><h3>Your eligibility</h3><p>Entry requirements and the free English Placement Test.</p></div>
+<div class="st"><div class="n">5</div><h3>Universities</h3><p>Examples that recognise the diploma for Year 1 entry.</p></div>
+<div class="st"><div class="n">6</div><h3>Fees and scholarships</h3><p>PKR 250,000 per semester plus GBP 500 to NCC Education.</p></div>
+</div>
+<div class="note" style="border-left-color:#233060"><b>7. Your next step.</b> Apply for January, sit the placement test, or simply take time to think. No obligation.</div>
+</div>
+</div></div>
+<p>Most sessions follow the same simple order, and take about <mark>[DURATION: admissions to confirm]</mark>.</p>
+<ol>
+<li><strong>Where you are now.</strong> We look at your results, or the grades you expect, and what you have enjoyed or found hard at school.</li>
+<li><strong>Where you want to go.</strong> Which degree interests you, which countries you are considering, and whether you want to keep the option of studying in Pakistan open.</li>
+<li><strong>Whether the foundation year fits.</strong> We explain the NCC Education Level 3 International Foundation Diploma in plain words: the four core units, the Business, Computing, Law and Accounting pathways, how it is assessed and how LIF delivers it over 14 months.</li>
+<li><strong>Your eligibility.</strong> We check your results against the entry requirements and explain the free NCC Education English Placement Test.</li>
+<li><strong>Universities and outcomes.</strong> We show you examples of universities that recognise the diploma for Year 1 entry. It is recognised by 100+ universities in 20+ countries (NCC Education), and entry always depends on your grades and each university's rules.</li>
+<li><strong>Fees and scholarships.</strong> We go through the fee of PKR 250,000 per semester, the GBP 500 payable to NCC Education UK, and whether you may be eligible for a merit-based scholarship.</li>
+<li><strong>Your next step.</strong> You leave knowing what to do next, whether that is applying for the <a href="https://lincolninternationalfoundation.com/foundation-year-admission-january-2027" target="_blank">January 2027 intake</a>, sitting the placement test, or simply taking time to think.</li>
+</ol>
+
+<h2>What should you bring?</h2><div class="gfx"><div class="gscroll"><div class="g" id="g6">
+<h2>Before you come</h2>
+<p class="sub">A short checklist for students and parents</p>
+<div class="two">
+<div class="card"><h3>What to bring</h3>
+<div class="ck"><i>✓</i>Latest results (O Level, IGCSE or Matric, plus any AS, A Level or Intermediate)</div>
+<div class="ck"><i>✓</i>Subjects and expected grades, if you are still waiting</div>
+<div class="ck"><i>✓</i>Degrees, universities or countries you have looked at</div>
+<div class="ck"><i>✓</i>Your questions, written down</div>
+<div class="ck"><i>✓</i>A parent or guardian, if possible</div></div>
+<div class="card alt"><h3>Questions worth asking</h3>
+<div class="ck"><i>?</i>Is the centre approved to teach this qualification?</div>
+<div class="ck"><i>?</i>Which universities accept it for my degree and country?</div>
+<div class="ck"><i>?</i>What is the full cost, including the awarding body's fee?</div>
+<div class="ck"><i>?</i>How are units assessed, and what if I fail one?</div>
+<div class="ck"><i>?</i>What help do I get with university applications?</div></div>
+</div></div></div></div>
+<ul>
+<li>Your latest results: O Level, IGCSE or Matric result statement, and any AS, A Level or Intermediate results</li>
+<li>If you are waiting for results, a list of the subjects you sat and the grades you expect</li>
+<li>Any degrees, universities or countries you have already looked at</li>
+<li>Your questions, written down, so nothing is forgotten</li>
+<li>A parent or guardian, if possible</li>
+</ul>
+<p>You do not need to bring anything to book. If you only have a rough idea of what you want, that is fine. Working it out is what the session is for.</p>
+
+<h2>Should parents come to the counselling session?</h2>
+<p>We recommend it. In most families, parents help make the final decision and pay the fees, so it helps when everyone hears the same answers at the same time. Parents often ask about recognition, total cost, how teaching works and what happens if a student does not get the grades a university asks for. Students tend to ask about pathways, assessments and campus life. Both sets of questions matter, and one session can cover them all.</p>
+
+<h2>What questions should you ask?</h2>
+<p>Whether you are speaking to us or to any other centre, these are worth asking:</p>
+<ol>
+<li>Is the centre approved by the awarding body to teach this qualification?</li>
+<li>Which universities recognise it for the degree I want, in the country I want?</li>
+<li>What are the entry requirements, and how is my English assessed?</li>
+<li>How long does the course take at this centre, and how many days a week are classes?</li>
+<li>How are units assessed: exams, assignments or presentations?</li>
+<li>What is the full cost, including the awarding body's fee?</li>
+<li>Are scholarships available, and how are they decided?</li>
+<li>What support do I get with university applications?</li>
+<li>What happens if I fail a unit?</li>
+<li>Can I meet the teachers or see the classrooms?</li>
+</ol>
+<p>Lincoln International Foundation is an NCC Education-accredited partner for the Level 3 International Foundation Diploma, and we are happy to answer every one of these.</p>
+
+<h2>What happens after the session?</h2>
+<p>Nothing, unless you want it to. If the foundation year fits, our team will help you apply, take the placement test and prepare your documents. If you need time, take it, and message us whenever you have a new question. New to this route? Read <a href="https://lincolninternationalfoundation.com/what-is-a-foundation-year" target="_blank">what a foundation year is</a> before you come.</p>
+<p><strong><a href="https://lincolninternationalfoundation.com/counselling" target="_blank">Book your free counselling session</a> or WhatsApp us on 0307 543 543 1, Monday to Saturday, 10am to 6pm.</strong></p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is the counselling session really free?</h3>
+<p>Yes. There is no fee for the session and no obligation to apply afterwards.</p>
+<h3>Do I need my results before I book?</h3>
+<p>No. You can book while you wait for results. Bring the subjects you sat and the grades you expect.</p>
+<h3>Can my parents join?</h3>
+<p>Yes, and we recommend it, so the whole family hears the same answers.</p>
+<h3>Will you tell me if the foundation year is not right for me?</h3>
+<p>Yes. If another route fits your goals better, for example if you want to study medicine or engineering in Pakistan, we will say so.</p>
+</div>
+<div class="sources"><b>Sources we checked</b><ol><li><a href="https://lincolninternationalfoundation.com/counselling" target="_blank" rel="noopener">LIF: Book a counselling session</a></li><li><a href="https://lincolninternationalfoundation.com/foundation-year" target="_blank" rel="noopener">LIF: The Foundation Programme (entry requirements and fees)</a></li><li><a href="https://www.nccedu.com/university-progression/" target="_blank" rel="noopener">NCC Education: University progression</a></li></ol></div>
+</details>
+<form class="fb" data-article="free-education-counselling-session" data-title="What happens in a free counselling session (and what to bring)">
+<h3>Editor feedback and questions</h3>
+<div class="row2"><label>Your name<input name="editor" required></label><label>Decision<select name="decision" required><option value="">Choose…</option><option>Approve</option><option>Approve with changes</option><option>Rewrite</option></select></label></div>
+<h4>1. Before we publish checklist</h4><div class="tw"><table class="ck"><tr><th>#</th><th>Check</th><th>Pass?</th><th>Comment</th></tr><tr><td>1</td><td>Answers one clear question no other LIF article answers</td><td><label><input type="radio" name="c1" value="Yes"> Yes</label> <label><input type="radio" name="c1" value="No"> No</label></td><td><input name="c1_note" placeholder="Comment"></td></tr><tr><td>2</td><td>First 2-3 sentences give the direct answer</td><td><label><input type="radio" name="c2" value="Yes"> Yes</label> <label><input type="radio" name="c2" value="No"> No</label></td><td><input name="c2_note" placeholder="Comment"></td></tr><tr><td>3</td><td>Includes something only LIF can add</td><td><label><input type="radio" name="c3" value="Yes"> Yes</label> <label><input type="radio" name="c3" value="No"> No</label></td><td><input name="c3_note" placeholder="Comment"></td></tr><tr><td>4</td><td>Every fact matches the &#x27;Facts we can say&#x27; list</td><td><label><input type="radio" name="c4" value="Yes"> Yes</label> <label><input type="radio" name="c4" value="No"> No</label></td><td><input name="c4_note" placeholder="Comment"></td></tr><tr><td>5</td><td>Shows writer, &#x27;Reviewed by&#x27; and date</td><td><label><input type="radio" name="c5" value="Yes"> Yes</label> <label><input type="radio" name="c5" value="No"> No</label></td><td><input name="c5_note" placeholder="Comment"></td></tr><tr><td>6</td><td>Main keyword in title, first paragraph and web address</td><td><label><input type="radio" name="c6" value="Yes"> Yes</label> <label><input type="radio" name="c6" value="No"> No</label></td><td><input name="c6_note" placeholder="Comment"></td></tr><tr><td>7</td><td>Links to hub page and 2-3 related articles</td><td><label><input type="radio" name="c7" value="Yes"> Yes</label> <label><input type="radio" name="c7" value="No"> No</label></td><td><input name="c7_note" placeholder="Comment"></td></tr><tr><td>8</td><td>Ends with a next step (counselling or WhatsApp)</td><td><label><input type="radio" name="c8" value="Yes"> Yes</label> <label><input type="radio" name="c8" value="No"> No</label></td><td><input name="c8_note" placeholder="Comment"></td></tr><tr><td>9</td><td>Brand rules: 14 months, &#x27;focused&#x27;, no &#x27;Karachi&#x27; in headings, no transport, no testimonials</td><td><label><input type="radio" name="c9" value="Yes"> Yes</label> <label><input type="radio" name="c9" value="No"> No</label></td><td><input name="c9_note" placeholder="Comment"></td></tr></table></div>
+<h4>2. Facts to confirm</h4><label class="fq">How long a counselling session takes<input name="f1" data-q="How long a counselling session takes"></label><label class="fq">Can sessions also be held by phone or video call?<input name="f2" data-q="Can sessions also be held by phone or video call?"></label><label class="fq">Is the order of the session as described right?<input name="f3" data-q="Is the order of the session as described right?"></label><label class="fq">Who from admissions usually runs the session?<input name="f4" data-q="Who from admissions usually runs the session?"></label>
+<h4>3. Your feedback</h4>
+<label>Anything unclear, wrong or missing?<textarea name="q1"></textarea></label>
+<label>Does the tone sound right for students and parents?<textarea name="q2"></textarea></label>
+<label>Do the graphics and photos work?<textarea name="q3"></textarea></label>
+<label>Anything we should never say, or must add?<textarea name="q4"></textarea></label>
+<label>Other questions for the writer<textarea name="q5"></textarea></label>
+<button type="submit">Save feedback</button><p class="msg" role="status"></p>
+</form>
+<div class="history" data-history="free-education-counselling-session"></div>
+</section>
+</main>
+<script>
+const LBL={ok:'Approved',ch:'Changes requested',rw:'Rewrite'};
+function cls(d){return d==='Approve'?'ok':d==='Rewrite'?'rw':'ch'}
+function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+async function load(){
+  try{const r=await fetch('/api/feedback');const j=await r.json();
+  document.querySelectorAll('[data-history]').forEach(el=>{const a=el.dataset.history;const items=(j.items||[]).filter(x=>x.article===a);
+    el.innerHTML=items.length?'<h4 style="color:#233060;margin:14px 0 4px">Saved reviews ('+items.length+')</h4>'+items.map(x=>'<div class="hitem"><b>'+esc(x.editor)+'</b> · '+esc(x.decision)+' · '+new Date(x.at).toLocaleString()+'<pre>'+esc(x.summary)+'</pre></div>').join(''):'';
+    const st=document.querySelector('[data-status="'+a+'"]');if(items.length){const d=items[0].decision;st.textContent=LBL[cls(d)];st.className='status '+cls(d)}
+  });}catch(e){}
+}
+document.querySelectorAll('form.fb').forEach(f=>f.addEventListener('submit',async ev=>{ev.preventDefault();const b=f.querySelector('button'),m=f.querySelector('.msg');b.disabled=true;m.textContent='Saving…';
+  const fd=new FormData(f);const lines=[];
+  const ck=[];for(let i=1;i<=9;i++){const v=fd.get('c'+i),n=fd.get('c'+i+'_note');ck.push({n:i,pass:v||'',note:n||''});if(v==='No'||n)lines.push('Check '+i+': '+(v||'-')+(n?' ('+n+')':''))}
+  const facts=[...f.querySelectorAll('[data-q]')].map(i=>({q:i.dataset.q,a:i.value}));facts.filter(x=>x.a).forEach(x=>lines.push(x.q+': '+x.a));
+  const qs=['Unclear/wrong/missing','Tone','Graphics and photos','Never say / must add','Questions for the writer'];const fb={};qs.forEach((q,i)=>{const v=fd.get('q'+(i+1));fb[q]=v||'';if(v)lines.push(q+': '+v)});
+  const body={article:f.dataset.article,title:f.dataset.title,editor:fd.get('editor'),decision:fd.get('decision'),checks:ck,facts,feedback:fb,summary:lines.join('\n')||'No comments.'};
+  try{const r=await fetch('/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw 0;m.textContent='Saved. Thank you.';f.reset();load()}catch(e){m.textContent='Could not save. Please try again, or add comments in the Google Doc.'}
+  b.disabled=false}));
+load();
+</script></body></html>
