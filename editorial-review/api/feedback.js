@@ -7,7 +7,7 @@ async function readAll() {
   for (const b of blobs) {
     try { const r = await get(b.pathname, { access: 'private' }); const txt = await new Response(r.stream).text(); items.push(JSON.parse(txt)); } catch (e) {}
   }
-  return items.sort((a, b) => b.at.localeCompare(a.at));
+  return items.filter(x => x.editor !== 'Claude test').sort((a, b) => b.at.localeCompare(a.at));
 }
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
