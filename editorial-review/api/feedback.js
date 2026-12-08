@@ -1,5 +1,5 @@
 const { put, list, get } = require('@vercel/blob');
-const OK = ['foundation-year-admission-january-2027','what-is-a-foundation-year','free-education-counselling-session'];
+const OK = { includes: (s) => /^[a-z0-9-]{3,90}$/.test(String(s || '')) };
 const clip = (s, n) => String(s || '').slice(0, n);
 async function readAll() {
   const { blobs } = await list({ prefix: 'feedback/' });
@@ -18,7 +18,7 @@ module.exports = async (req, res) => {
       if (!OK.includes(b.article) || !b.editor || !b.decision) return res.status(400).json({ error: 'missing fields' });
       const at = new Date().toISOString();
       const rec = { at, article: b.article, title: clip(b.title, 200), editor: clip(b.editor, 100), decision: clip(b.decision, 40),
-        checks: (b.checks || []).slice(0, 9), facts: (b.facts || []).slice(0, 10).map(x => ({ q: clip(x.q, 300), a: clip(x.a, 2000) })),
+        facts: (b.facts || []).slice(0, 10).map(x => ({ q: clip(x.q, 300), a: clip(x.a, 2000) })),
         feedback: Object.fromEntries(Object.entries(b.feedback || {}).slice(0, 8).map(([k, v]) => [clip(k, 60), clip(v, 5000)])), summary: clip(b.summary, 20000) };
       await put(`feedback/${b.article}/${at.replace(/[:.]/g, '-')}.json`, JSON.stringify(rec), { access: 'private', contentType: 'application/json', addRandomSuffix: true });
       return res.status(200).json({ ok: true });
