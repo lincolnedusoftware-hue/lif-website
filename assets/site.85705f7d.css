@@ -820,7 +820,7 @@ a.photo{text-decoration:none}
 .x-bar-f i{display:block;height:100%;border-radius:999px;transform-origin:left;transform:scaleX(0);transition:transform 1.8s var(--ease) .4s}
 .x-bars.in .x-bar-f i{transform:scaleX(1)}.x-bars.in .new .x-bar-f i{transition-delay:1.1s}
 .old .x-bar-f i{width:100%;background:#c3c6cf}
-.new .x-bar-f i{width:58.34%;background:linear-gradient(90deg,var(--navy),var(--red));box-shadow:0 6px 22px rgba(200,35,41,.35)}
+.new .x-bar-f i{width:37.5%;background:linear-gradient(90deg,var(--navy),var(--red));box-shadow:0 6px 22px rgba(200,35,41,.35)}
 .new .x-bar-l,.new b{color:var(--red)}
 .x-save{margin:56px 0 0;font-size:clamp(1.3rem,2.6vw,2rem);font-weight:600;color:var(--ink)}
 .x-save span{font-size:1.9em;background:linear-gradient(90deg,var(--navy),var(--red));-webkit-background-clip:text;background-clip:text;color:transparent;margin-right:8px}

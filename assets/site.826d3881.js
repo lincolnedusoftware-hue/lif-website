@@ -138,7 +138,7 @@
       if (i < qs.length) { var f = qs[i].querySelector('input:checked') || qs[i].querySelector('input'); if (f && card.contains(d.activeElement)) f.focus(); }
     }
     function verdict(now, grades) {
-      if (now === 'a') return ['The foundation year could be your faster route', 'If AS or A Levels aren’t going the way you hoped, the foundation year takes you to Year 1 of a degree in 14 months. We’ll look at your completed qualifications together.'];
+      if (now === 'a') return ['The foundation year could be your faster route', 'If AS or A Levels aren’t going the way you hoped, the foundation year takes you to Year 1 of a degree in 9 months. We’ll look at your completed qualifications together.'];
       if (now === 'wait') return ['You can start now, while you wait', 'Your place depends on your final results, but there’s no need to wait to plan. Talk to us now and we’ll be ready when your results arrive.'];
       if (grades === 'strong') return ['You look ready for the foundation year', 'With five or more Cs at O Level (including English and Maths), or 55% or above in Matric, you meet the usual entry requirements.'];
       if (grades === 'close') return ['You may well be ready. Let’s check together', 'You’re close to the usual entry requirements. A short counselling session will tell you exactly where you stand.'];
