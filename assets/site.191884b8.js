@@ -307,6 +307,13 @@
   }, true);
 })();
 
+// Microsoft Clarity heatmaps and recordings (user, 2026-12-28). Project "Lincoln International Foundation".
+(function (c, l, a, r, i, t, y) {
+  c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+  t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+  y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+})(window, document, 'clarity', 'script', '1001sxi7d2d');
+
 // Home hero video: always try to play (muted background loop). Data saver keeps the poster.
 // If the browser blocks autoplay (e.g. iPhone Low Power Mode), start on the first tap or scroll.
 (function () {
